@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Catálogo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .card:hover{ transform: scale(1.05); z-index:10; }
+  </style>
+  <script>
+    function comprar(link){ window.location.href = link; }
+  </script>
+</head>
+<body class="bg-black text-white font-sans">
+
+<!-- HEADER -->
+<header class="bg-black p-5 flex justify-between items-center border-b border-gray-800">
+  <h1 class="text-2xl font-bold text-red-600">Store fire</h1>
+  <nav>
+    <a href="#produtos" class="mx-3 hover:text-gray-300">Catálogo</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative h-[55vh] flex items-center px-10" style="background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover;">
+  <div class="bg-black/70 p-6 rounded-xl max-w-xl">
+    <h2 class="text-4xl font-bold mb-4">Natflix Fitness</h2>
+    <p class="mb-4">Transforme seu corpo e rotina com treinos simples.</p>
+    <p class="text-2xl font-bold text-green-400 mb-4">R$ 44,90</p>
+    <button onclick="comprar('https://go.hotmart.com/L101415084S')" class="bg-red-600 px-6 py-3 rounded-xl font-bold hover:bg-red-700">▶ Comprar Agora</button>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section id="produtos" class="p-10">
+  <h2 class="text-3xl font-bold mb-8">🔥Produtos Completo</h2>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+    <!-- CARD TEMPLATE -->
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between transition">
+      <img src="https://static-media.hotmart.com/qOaEBFYEeMyNOgKHfIstYrjUcVQ=/295x165/smart/filters:quality(100)/hotmart/product_pictures/a393bdf1-4d6e-4a59-9549-465bd5272e5a/Semnome600x600px3.png" class="rounded-lg mb-3">
+      <h3 class="font-bold">Natflix Fitness</h3>
+      <p class="text-gray-300 text-sm">Treinos simples e eficientes</p>
+      <p class="text-green-400 font-bold mt-2">R$ 44,90</p>
+      <button onclick="comprar('https://go.hotmart.com/L101415084S')" class="mt-3 bg-green-600 py-2 rounded-lg hover:bg-green-700">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://hotmart.s3.amazonaws.com/product_pictures/5c920ac7-c709-4f9c-9b80-ea274dfc481d/1.png" class="rounded-lg mb-3">
+      <h3 class="font-bold">Emagrecendo com Saúde</h3>
+      <p class="text-gray-300 text-sm">Perca peso com saúde</p>
+      <p class="text-green-400 font-bold mt-2">R$ 27,90</p>
+      <button onclick="comprar('https://go.hotmart.com/P99956072F')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://cdn.xquiz.co/images/be478d93-2c7d-4c64-9805-dd7888aa8164" class="rounded-lg mb-3">
+      <h3 class="font-bold">Desafio Vida Organizada</h3>
+      <p class="text-gray-300 text-sm">Controle total da sua vida</p>
+      <p class="text-green-400 font-bold mt-2">R$ 27,90</p>
+      <button onclick="comprar('https://kiwify.app/RARXvZv?afid=bi5gh9vX')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://dlzpblyjxiqfa.cloudfront.net/3999928799/products/vmvpb6tqgdzqikjr31ingpyio" class="rounded-lg mb-3">
+      <h3 class="font-bold">Primeira Venda 24H</h3>
+      <p class="text-gray-300 text-sm">Venda rápida online</p>
+      <p class="text-green-400 font-bold mt-2">R$ 19,90</p>
+      <button onclick="comprar('https://go.hotmart.com/I105503406A')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://aws-assets.kiwify.com.br/cdn-cgi/image/fit=scale-down,width=2000/RC7A7GY6ZSKFHTD/img_builder_94aa2f07-2051-47ab-8bd2-c1a1426cc523_55f36022f02e4f9bab1f85d4e0a24f3e.png" class="rounded-lg mb-3">
+      <h3 class="font-bold">Fábrica de Viradas</h3>
+      <p class="text-gray-300 text-sm">Mude sua vida</p>
+      <p class="text-green-400 font-bold mt-2">R$ 27,90</p>
+      <button onclick="comprar('https://pay.kiwify.com.br/ot2h4fM?afid=er0NkyMr')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://aws-assets.kiwify.com.br/cdn-cgi/image/fit=scale-down,width=256/pcBcVhqw0rCEpwR/imagem-curso-07_1287bade80954b70b1591d8ab74433fb.png" class="rounded-lg mb-3">
+      <h3 class="font-bold">IA no YouTube</h3>
+      <p class="text-gray-300 text-sm">Ganhe com IA</p>
+      <p class="text-green-400 font-bold mt-2">R$ 36,72</p>
+      <button onclick="comprar('https://pay.kiwify.com.br/am5fGem?afid=z7JmJn7A')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://static-media.hotmart.com/o3qWtDVR5ShhkaHKc0OGqZLDfuY=/300x300/smart/filters:format(webp):background_color(white)/hotmart/product_pictures/d2f25638-1e7a-4f0c-b480-fe3bb3d4218f/imgprodutohotmart6.png?w=920" class="rounded-lg mb-3">
+      <h3 class="font-bold">Leadlovers</h3>
+      <p class="text-gray-300 text-sm">Automação de vendas</p>
+      <p class="text-green-400 font-bold mt-2">R$ 197,00</p>
+      <button onclick="comprar('https://go.hotmart.com/W105503704A?dp=1')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+    <div class="card bg-gray-900 p-4 rounded-xl flex flex-col justify-between">
+      <img src="https://static-media.hotmart.com/FB8XQsYf-fPc6ZNrMYaMcm-JYMI=/295x165/smart/filters:quality(100)/hotmart/product_pictures/93d319c9-c4f4-43ae-97f7-d62953bc5044/Capturadetela20260421230623.png" class="rounded-lg mb-3">
+      <h3 class="font-bold">Confeitaria Profissional</h3>
+      <p class="text-gray-300 text-sm">Lucre com bolos</p>
+      <p class="text-green-400 font-bold mt-2">R$ 49,90</p>
+      <button onclick="comprar('https://go.hotmart.com/P105503777R')" class="mt-3 bg-green-600 py-2 rounded-lg">Comprar</button>
+    </div>
+
+  </div>
+</section>
+
+<footer class="text-center p-5 text-gray-500">
+  © 2026 CazoteFlix
+</footer>
+
+<!-- COMENTÁRIOS AO VIVO -->
+<div id="comentarios" class="fixed left-5 bottom-20 space-y-2 z-50"></div>
+
+<script>
+const comentarios = [
+  "🔥 João acabou de comprar Natflix Fitness!",
+  "💰 Maria comprou Primeira Venda 24H",
+  "🚀 Carlos adquiriu IA no YouTube",
+  "📚 Ana comprou Emagrecendo com Saúde",
+  "🔥 Pedro acabou de comprar Confeitaria Profissional",
+  "💸 Lucas acabou de comprar Leadlovers",
+  "🔥 Fernanda garantiu Fábrica de Viradas",
+  "📈 Rafael comprou Primeira Venda 24H",
+  "💰 Juliana acabou de comprar IA no YouTube",
+  "🔥 Marcos comprou Natflix Fitness",
+  "🚀 Bruna garantiu Desafio Vida Organizada",
+  "💸 Felipe acabou de comprar Emagrecendo com Saúde",
+  "🔥 Amanda comprou Confeitaria Profissional",
+  "📊 Rodrigo adquiriu Leadlovers",
+  "💰 Camila comprou Primeira Venda 24H",
+  "🔥 Eduardo acabou de comprar Natflix Fitness",
+  "🚀 Bianca comprou IA no YouTube",
+  "💸 Gustavo garantiu Fábrica de Viradas"
+];
+
+function mostrarComentario(){
+  const container = document.getElementById('comentarios');
+  const div = document.createElement('div');
+  div.className = "bg-black/80 text-white px-4 py-2 rounded-lg shadow-lg text-sm animate-pulse";
+  div.innerText = comentarios[Math.floor(Math.random()*comentarios.length)];
+
+  container.appendChild(div);
+
+  setTimeout(()=>{ div.remove(); }, 5000);
+}
+
+setInterval(mostrarComentario, 2000);
+</script>
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a href="https://wa.me/552292699115" target="_blank" class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white px-5 py-3 rounded-full shadow-lg flex items-center gap-2">
+  💬 WhatsApp
+</a>
+
+<!-- CONTATO -->
+<section class="text-center p-6 text-gray-400">
+  <p>Contato via WhatsApp: (22) 9269-9115</p>
+</section>
+
+
+<!-- NÍVEL EXTREMO -->
+<section class="bg-gradient-to-r from-red-600 to-black text-center py-12 mt-10">
+  <h2 class="text-4xl font-bold mb-4">🔥 Oferta de Nível Extremo</h2>
+  <p class="mb-4 text-lg">Aproveite agora antes que o acesso seja encerrado</p>
+  <p class="text-yellow-400 font-bold mb-6">⏳ Últimas vagas disponíveis hoje</p>
+  <a href="https://go.hotmart.com/W105503704A?dp=1" class="bg-green-500 hover:bg-green-600 px-10 py-4 rounded-2xl text-xl font-bold shadow-lg">
+    QUERO NÍVEL EXTREMO
+  </a>
+  <p class="mt-4 text-gray-300">🔥 Acesso direto ao produto Automação de Vendas (Leadlovers)</p>
+</section>
+
+<script>
+// contador regressivo simples
+let tempo = 600;
+function atualizarTempo(){
+  let min = Math.floor(tempo/60);
+  let sec = tempo % 60;
+  document.getElementById('timer').innerText = min+":"+(sec<10?"0":"")+sec;
+  if(tempo>0) tempo--;
+}
+setInterval(atualizarTempo,1000);
+</script>
+
+<section class="text-center py-6">
+  <p class="text-red-400">⏳ Tempo restante da oferta: <span id="timer">10:00</span></p>
+</section>
+
+</body>
+</html>
+
+</body>
+</html>
